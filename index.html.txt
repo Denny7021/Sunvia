@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Underwear Shop | Premium Innerwear</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f7f7f7;
+            color: #222;
+        }
+
+        header {
+            background: #E91E63;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.4rem;
+        }
+
+        .tagline {
+            margin-top: 10px;
+            font-size: 1.2rem;
+        }
+
+        .section {
+            padding: 30px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            border-left: 5px solid #E91E63;
+            padding-left: 10px;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 15px;
+            background: #E91E63;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Your Underwear Shop</h1>
+        <p class="tagline">Premium Quality Innerwear for Men & Women</p>
+    </header>
+
+    <div class="section">
+        <h2>About Us</h2>
+        <p>
+            Welcome to <b>Your Underwear Shop</b> — your trusted place for premium quality innerwear.
+            We offer soft, skin-friendly, and stylish underwear designed for everyday comfort.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>Our Products</h2>
+
+        <div class="products">
+
+            <div class="card">
+                <img src="https://via.placeholder.com/300x250?text=Men+Briefs" alt="Men Briefs">
+                <h3>Men’s Briefs</h3>
+                <p>Soft cotton, long-lasting fabric.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://via.placeholder.com/300x250?text=Boxers" alt="Men Boxers">
+                <h3>Men’s Boxers</h3>
+                <p>Comfortable & breathable fit.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://via.placeholder.com/300x250?text=Ladies+Panties" alt="Women's Panties">
+                <h3>Women’s Panties</h3>
+                <p>Premium, soft & stretchable fabric.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://via.placeholder.com/300x250?text=Bra+Collection" alt="Bras">
+                <h3>Bra Collection</h3>
+                <p>Padded, non-padded, everyday wear.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Why Choose Us?</h2>
+        <ul>
+            <li>High-quality, skin-friendly fabric</li>
+            <li>Affordable prices</li>
+            <li>Multiple sizes & colors</li>
+            <li>Latest innerwear trends</li>
+            <li>Trusted local shop</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Contact Us</h2>
+        <p><b>Address:</b> Add your shop address</p>
+        <p><b>Phone:</b> +91 00000 00000</p>
+        <p><b>WhatsApp:</b> +91 00000 00000</p>
+
+        <a class="btn" href="https://wa.me/910000000000">Chat on WhatsApp</a>
+    </div>
+
+    <footer>
+        © 2025 Underwear Shop | All Rights Reserved.
+    </footer>
+
+</body>
+</html>
